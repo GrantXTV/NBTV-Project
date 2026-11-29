@@ -1,7 +1,7 @@
 
 # NBTV-Project
 NBTV SDR 
-Version 1.51
+Version 1.66
 
 NBTV SDR puts the NBTV system on the air. It encodes pictures and stereo sound and transmits them as OFDM. It also receives and decodes, in the same window.
 
@@ -26,6 +26,7 @@ Getting started
 5. To transmit, choose a picture source and press TX. Start with a low TX level.
 
 
-<img width="959" height="525" alt="Screenshot_NBTV_SDR" src="https://github.com/user-attachments/assets/02adfd8b-fbaa-4e5b-83ce-63a40d2133df" />
+<img width="958" height="523" alt="Screenshot_NBTV_SDR" src="https://github.com/user-attachments/assets/f87f9f76-7f27-41ca-89f1-d18c6154e322" />
+
 
 <hr>
