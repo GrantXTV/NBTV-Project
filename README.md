@@ -1,3 +1,4 @@
+
 # NBTV-Project
 NBTV SDR 
 Version 2.07
@@ -24,6 +25,6 @@ Getting started
 4. Set the guard, frame rate and the other modem settings to match the other station. Or tick "Auto mode (RX)" and the receiver finds them itself.
 5. To transmit, choose a picture source and press TX. Start with a low TX level.
 
-<img width="958" height="523" alt="Screenshot_NBTV_SDR" src="https://github.com/user-attachments/assets/4a7f73e3-cd3b-4585-9489-9cd6a29013fe" />
+<img width="959" height="522" alt="Screenshot_NBTV_SDR" src="https://github.com/user-attachments/assets/ff50a28f-ddf5-4145-8fd3-a53c4b282eb2" />
 
 <hr>
