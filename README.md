@@ -1,6 +1,6 @@
 # NBTV-Project
 NBTV SDR 
-Version 2.40
+Version 2.42
 
 NBTV SDR puts the NBTV system on the air. It encodes pictures and stereo sound and transmits them as OFDM. It also receives and decodes, in the same window.
 
