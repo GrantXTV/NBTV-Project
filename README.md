@@ -1,15 +1,15 @@
 # NBTV-Project
 NBTV SDR 
-Version 2.44
+Version 2.46
 
 NBTV SDR puts the NBTV system on the air. It encodes pictures and stereo sound and transmits them as OFDM. It also receives and decodes, in the same window.
 
 It uses the same codec and modem as the NBTV OFDM Lab, so the lab and NBTV SDR understand each other.
 
-The window has three parts:
-  - left: Encode and TX
-  - centre: On the air - the settings the transmitter and receiver share
-  - right: Decoder and RX
+1. Press "Radio / I/Q setup..." (Encode and TX) and set up your hardware:
+   - ExSDR radio: choose the serial port from the drop-down and the 192 kHz sound card's output and input.
+   - HackRF: choose the HackRF.
+   - ANAN G2 family: is now supported, (simulation testing only, not with hardware).
 
 NBTV SDR is half duplex. It receives until you press TX, and goes back to receive when you press TX again. It always starts on receive.
 
