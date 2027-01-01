@@ -2,6 +2,8 @@
 NBTV SDR 
 Version 2.48
 
+Design to send television signals long distance over HF, using the 10 meter band between 29.0 to 29.5 MHz.   
+
 NBTV SDR puts the NBTV system on the air. It encodes pictures and stereo sound and transmits them as OFDM. It also receives and decodes, in the same window.
 
 This Television system is half duplex, it receives until you press TX, and goes back to receive when you press TX again. It always starts on receive.
