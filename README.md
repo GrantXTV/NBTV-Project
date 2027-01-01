@@ -14,7 +14,7 @@ Getting started
    - ExSDR radio: choose the serial port from the drop-down and the 192 kHz sound card's output and input.
    - HackRF: choose the HackRF.
    - ANAN G2 family: is now supported, (simulation testing only, not with hardware).
-   - Radioberry for the  Raspberry Pi 4 & 5.
+   - Radioberry for the  Raspberry Pi 4 & 5, (simulation testing only, not with hardware).
 2. Choose Hardware.
 3. Set the frequency (centre). Click or roll the mouse wheel on the digits, or type kHz in the box.
 4. Set the guard, frame rate and the other modem settings to match the other station. Or tick "Auto mode (RX)" and the receiver finds them itself.
